@@ -6,7 +6,7 @@ packages:
 catalog:
   '@nuxt/kit': ^4.7.1
   '@nuxt/schema': ^4.7.1
-  '@nuxt/ui': ^4.11.0
+  '@nuxt/ui': ^4.13.3
   nuxt: ^4.7.1
   vue: latest
 
